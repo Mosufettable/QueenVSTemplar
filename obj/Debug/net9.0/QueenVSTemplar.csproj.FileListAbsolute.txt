@@ -1,0 +1,14 @@
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\bin\Debug\net9.0\QueenVSTemplar.exe
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\bin\Debug\net9.0\QueenVSTemplar.deps.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\bin\Debug\net9.0\QueenVSTemplar.runtimeconfig.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\bin\Debug\net9.0\QueenVSTemplar.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\bin\Debug\net9.0\QueenVSTemplar.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.AssemblyInfoInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.AssemblyInfo.cs
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.csproj.CoreCompileInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\refint\QueenVSTemplar.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\QueenVSTemplar.genruntimeconfig.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\QueenVSTemplar\obj\Debug\net9.0\ref\QueenVSTemplar.dll
